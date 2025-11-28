@@ -1,8 +1,12 @@
 {
-  "name": "crawl4ai-mcp-server",
+  "name": "@iflow-mcp/crawl4ai-mcp-server",
   "version": "1.0.0",
+  "type": "module",
   "description": "MCP Server for Crawl4AI - Enable AI assistants to access web scraping and crawling via Model Context Protocol",
   "main": "dist/index.js",
+  "bin": {
+    "crawl4ai-mcp-server": "./bin/crawl4ai-mcp-server.js"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "wrangler dev",
